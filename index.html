@@ -159,17 +159,14 @@ summary{list-style-position:outside}
 <p style="margin: 0 0 8px"><a href="mailto:hetrocadesprivatelimited@gmail.com" style="font-weight: 600">hetrocadesprivatelimited@gmail.com</a></p>
 <p style="margin: 0; color: #46525F">Hyderabad · Bangalore · Mumbai · Chennai</p>
 </div>
-<form action="https://formsubmit.co/hetrocadesprivatelimited@gmail.com" method="POST" style="flex: 999 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
-<input type="hidden" name="_subject" value="New enquiry from hetrocades.com">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://hetrocades.com/#contact">
-<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form id="enq" style="flex: 999 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Name<input type="text" name="name" required style="padding: 13px 14px; border: 1px solid #C9C4B8; border-radius: 8px; background: #F6F5F1"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Phone<input type="tel" name="phone" required style="padding: 13px 14px; border: 1px solid #C9C4B8; border-radius: 8px; background: #F6F5F1"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Email<input type="email" name="email" style="padding: 13px 14px; border: 1px solid #C9C4B8; border-radius: 8px; background: #F6F5F1"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Service<select name="service" style="padding: 13px 14px; border: 1px solid #C9C4B8; border-radius: 8px; background: #F6F5F1"><option>Labour &amp; industrial</option><option>Labour compliance automation (early access)</option><option>RERA</option><option>Factory &amp; environment</option><option>Interior design</option></select></label>
 <label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Message<textarea name="message" rows="4" style="padding: 13px 14px; border: 1px solid #C9C4B8; border-radius: 8px; background: #F6F5F1"></textarea></label>
-<button type="submit" style="grid-column: 1 / -1; justify-self: start; padding: 15px 28px; background: #13202E; color: #F6F5F1; border: 0; border-radius: 8px; font-weight: 600; font-size: 16px; cursor: pointer">Send enquiry</button>
+<button type="submit" style="grid-column: 1 / -1; justify-self: start; padding: 15px 28px; background: #13202E; color: #F6F5F1; border: 0; border-radius: 8px; font-weight: 600; font-size: 16px; cursor: pointer">Send enquiry on WhatsApp</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 14px; color: #5A6572">Opens WhatsApp with your details filled in. Prefer email? Write to <a href="mailto:hetrocadesprivatelimited@gmail.com">hetrocadesprivatelimited@gmail.com</a>.</p>
 </form>
 </div>
 </section>
@@ -189,5 +186,8 @@ summary{list-style-position:outside}
 </footer>
 
 </div>
+<script>
+document.getElementById('enq').addEventListener('submit',function(e){e.preventDefault();var f=e.target;function g(n){return (f.elements[n].value||'').trim();}var t='New enquiry from hetrocades.com\nName: '+g('name')+'\nPhone: '+g('phone')+(g('email')?'\nEmail: '+g('email'):'')+'\nService: '+g('service')+(g('message')?'\nMessage: '+g('message'):'');window.location.href='https://wa.me/918247273572?text='+encodeURIComponent(t);});
+</script>
 </body>
 </html>
